@@ -1,5 +1,3 @@
-# AWP GUI
-
 AWP's GUI is built using Python's Tkinter, and has currently been tested to run on Windows 11 and MacOS 13+
 
 ## Usage
